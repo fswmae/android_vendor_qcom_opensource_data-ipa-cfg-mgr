@@ -46,6 +46,7 @@
 #include "IOffloadManager.h"
 #include "IpaEventRelay.h"
 #include "LocalLogBuffer.h"
+#include <memory>
 
 /* Avoid the namespace litering everywhere */
 using RET = ::IOffloadManager::RET;

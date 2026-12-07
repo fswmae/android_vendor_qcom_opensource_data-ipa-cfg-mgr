@@ -39,6 +39,7 @@
 
 /* Internal Includes */
 #include "IOffloadManager.h"
+#include <memory>
 
 using ::std::shared_ptr;
 

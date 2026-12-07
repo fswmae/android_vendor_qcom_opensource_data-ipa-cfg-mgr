@@ -52,6 +52,7 @@ SPDX-License-Identifier: BSD-3-Clause-Clear
 #include "IPACM_Iface.h"
 #include "IPACM_Config.h"
 #include <unistd.h>
+#include <vector>
 
 const char *IPACM_OffloadManager::DEVICE_NAME = "/dev/wwan_ioctl";
 

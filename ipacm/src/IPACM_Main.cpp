@@ -118,6 +118,7 @@ typedef uint32_t in_addr_t;
 #endif
 
 #include "IPACM_LanToLan.h"
+#include <memory>
 
 #define IPA_DRIVER  "/dev/ipa"
 

@@ -51,6 +51,7 @@ SPDX-License-Identifier: BSD-3-Clause-Clear
 #include "AIDL.h"
 #include "LocalLogBuffer.h"
 #include "PrefixParser.h"
+#include <memory>
 
 /* Namespace pollution avoidance */
 
